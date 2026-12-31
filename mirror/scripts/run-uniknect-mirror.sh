@@ -264,8 +264,8 @@ python3 "$SCRIPT_DIR/build_final_report.py" \
   --branch "$DEFAULT_BRANCH" --sha "$SHA" --release-url "$RELEASE_URL" || mark_warn final-report
 cp -f "$ROOT/MIRROR-FINAL.md" "$ROOT/MIRROR.md" 2>/dev/null || true
 cp -f "$ROOT/MIRROR-FINAL.md" "$ARCHIVE/MIRROR-FINAL.md"
-cp -f "$ARCHIVE/RELEASE-NOTES-final-${RUN_ID}.md" "$ARCHIVE/RELEASE-NOTES-final.md" 2>/dev/null || true
 cp -f "$ROOT/MIRROR-FINAL.md" "$META/MIRROR-FINAL.md"
+cp -f "$ROOT/archive/RELEASE-NOTES-final-${RUN_ID}.md" "$ARCHIVE/RELEASE-NOTES-final.md"
 cp -f "$ARCHIVE/RELEASE-NOTES-final.md" "$META/RELEASE-NOTES-final.md"
 
 FINAL_META_TGZ="${ARCHIVE}/${UP_REPO}-mirror-metadata-final-${RUN_ID}.tar.gz"

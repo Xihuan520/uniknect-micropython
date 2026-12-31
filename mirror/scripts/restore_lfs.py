@@ -32,7 +32,11 @@ def sha256(path: Path) -> str:
 
 
 def git(args: list[str], cwd: Path) -> str:
-    p = subprocess.run(["git", *args], cwd=cwd, text=True, capture_output=True, check=True)
+    return git_bytes(args, cwd).decode("utf-8", errors="replace")
+
+
+def git_bytes(args: list[str], cwd: Path) -> bytes:
+    p = subprocess.run(["git", *args], cwd=cwd, capture_output=True, check=True)
     return p.stdout
 
 
@@ -63,11 +67,12 @@ def main() -> int:
         if ".." in Path(rel).parts or Path(rel).is_absolute():
             continue
         try:
-            pointer_text = git(["show", f"HEAD:{rel}"], work)
+            pointer_bytes = git_bytes(["show", f"HEAD:{rel}"], work)
         except subprocess.CalledProcessError:
             continue
-        if not pointer_text.startswith("version https://git-lfs.github.com/spec/v1"):
+        if not pointer_bytes.startswith(b"version https://git-lfs.github.com/spec/v1"):
             continue
+        pointer_text = pointer_bytes.decode("utf-8", errors="replace")
 
         pointer = parse_pointer(pointer_text)
         expected_oid = pointer.get("oid", "").removeprefix("sha256:")

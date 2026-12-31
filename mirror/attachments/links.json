@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T19:50:51.723704+00:00",
-  "total_urls": 517,
+  "generated_at": "2026-12-31T19:54:34.731593+00:00",
+  "total_urls": 552,
   "candidate_attachments": 21,
   "links": [
     {
@@ -188,6 +188,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/http/http.py"
       ]
     },
@@ -196,6 +197,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/http/http.py"
       ]
     },
@@ -204,6 +206,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/http/http.py"
       ]
     },
@@ -212,6 +215,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/http/http.py"
       ]
     },
@@ -224,6 +228,7 @@
         "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
         "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
         "docs/schematics/en.DM00244518.pdf",
+        "mirror/attachments/links.json",
         "modules/audio/Audio-API参考手册.pdf",
         "modules/ble/BLE-API参考手册.pdf",
         "modules/ble_client/BLE_Client-API参考手册.pdf",
@@ -252,6 +257,7 @@
         "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
         "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
         "docs/schematics/en.DM00244518.pdf",
+        "mirror/attachments/links.json",
         "modules/audio/Audio-API参考手册.pdf",
         "modules/ble/BLE-API参考手册.pdf",
         "modules/ble_client/BLE_Client-API参考手册.pdf",
@@ -280,6 +286,7 @@
         "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
         "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
         "docs/schematics/en.DM00244518.pdf",
+        "mirror/attachments/links.json",
         "modules/audio/Audio-API参考手册.pdf",
         "modules/ble/BLE-API参考手册.pdf",
         "modules/ble_client/BLE_Client-API参考手册.pdf",
@@ -308,6 +315,7 @@
         "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
         "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
         "docs/schematics/en.DM00244518.pdf",
+        "mirror/attachments/links.json",
         "modules/audio/Audio-API参考手册.pdf",
         "modules/ble/BLE-API参考手册.pdf",
         "modules/ble_client/BLE_Client-API参考手册.pdf",
@@ -332,7 +340,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "LICENSE"
+        "LICENSE",
+        "mirror/attachments/links.json"
       ]
     },
     {
@@ -340,7 +349,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "LICENSE"
+        "LICENSE",
+        "mirror/attachments/links.json"
       ]
     },
     {
@@ -351,6 +361,7 @@
         "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
         "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
         "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "mirror/attachments/links.json",
         "modules/audio/Audio-API参考手册.pdf",
         "modules/ble/BLE-API参考手册.pdf",
         "modules/ble_client/BLE_Client-API参考手册.pdf",
@@ -378,6 +389,7 @@
         "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
         "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
         "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "mirror/attachments/links.json",
         "modules/audio/Audio-API参考手册.pdf",
         "modules/ble/BLE-API参考手册.pdf",
         "modules/ble_client/BLE_Client-API参考手册.pdf",
@@ -402,7 +414,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "docs/schematics/en.DM00244518.pdf"
+        "docs/schematics/en.DM00244518.pdf",
+        "mirror/attachments/links.json"
       ]
     },
     {
@@ -414,6 +427,7 @@
         "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
         "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
         "docs/schematics/en.DM00244518.pdf",
+        "mirror/attachments/links.json",
         "modules/audio/Audio-API参考手册.pdf",
         "modules/ble/BLE-API参考手册.pdf",
         "modules/ble_client/BLE_Client-API参考手册.pdf",
@@ -438,6 +452,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/http/http_simplex.py"
       ]
     },
@@ -446,6 +461,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/http/http_simplex.py"
       ]
     },
@@ -454,6 +470,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/http/http_duplex.py"
       ]
     },
@@ -462,6 +479,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/http/http_duplex.py"
       ]
     },
@@ -471,7 +489,19 @@
       "downloadable": false,
       "sources": [
         "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json",
+        "mirror/repository.json",
         "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "mirror/scripts/sync_upstream_releases.py",
+        "uniknect-micropython-mirror/sync_upstream_releases.py"
       ]
     },
     {
@@ -479,7 +509,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -487,7 +519,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -495,7 +529,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -503,7 +539,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -511,7 +549,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -519,7 +559,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -527,7 +569,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -535,7 +579,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -543,7 +589,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -551,7 +599,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -559,7 +609,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -567,7 +619,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -575,7 +629,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -583,7 +639,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -591,7 +649,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -599,7 +659,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -607,7 +669,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -615,7 +679,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -623,7 +689,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -631,7 +699,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -639,7 +709,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -647,7 +719,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -655,7 +729,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -663,7 +739,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -671,7 +749,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -679,7 +759,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -687,7 +769,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -695,7 +779,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -703,7 +789,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -711,7 +799,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -719,7 +809,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -727,7 +819,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -735,7 +829,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -743,7 +839,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -751,7 +849,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -759,7 +859,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -767,7 +869,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -775,7 +879,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -783,7 +889,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -791,7 +899,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -799,7 +909,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -807,7 +919,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -815,7 +929,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -823,7 +939,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -831,7 +949,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -839,7 +959,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -847,7 +969,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -855,7 +979,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -863,7 +989,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -871,7 +999,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -879,7 +1009,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -887,7 +1019,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -895,7 +1029,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -903,7 +1039,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -911,7 +1049,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -919,7 +1059,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -927,7 +1069,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -935,7 +1079,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -943,7 +1089,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -951,7 +1099,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -959,7 +1109,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -967,7 +1119,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -975,7 +1129,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -983,7 +1139,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -991,7 +1149,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -999,7 +1159,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1007,7 +1169,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1015,7 +1179,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1023,7 +1189,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1031,7 +1199,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1039,7 +1209,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1047,7 +1219,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1055,7 +1229,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1063,7 +1239,99 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/uniknect-micropython/releases/505775623",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/uniknect-micropython/releases/505775623/assets",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/uniknect-micropython/releases/assets/979922136",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/uniknect-micropython/releases/assets/979922142",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/uniknect-micropython/releases/assets/979922143",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/uniknect-micropython/releases/assets/979922144",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/uniknect-micropython/releases/assets/979922146",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/uniknect-micropython/tarball/archive-20270101-034947",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Xihuan520/uniknect-micropython/zipball/archive-20270101-034947",
+      "classification": "mirror-self-api-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
       ]
     },
     {
@@ -1071,7 +1339,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1079,7 +1349,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1087,7 +1359,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1095,7 +1369,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1103,7 +1379,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1111,7 +1389,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1119,7 +1399,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1127,7 +1409,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1135,7 +1419,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1143,7 +1429,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1151,7 +1439,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1159,7 +1449,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1167,7 +1459,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1175,7 +1469,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1183,7 +1479,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1191,7 +1489,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1199,7 +1499,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1207,7 +1509,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1215,7 +1519,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1223,7 +1529,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1231,7 +1539,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1239,7 +1549,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1247,7 +1559,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1255,7 +1569,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1263,7 +1579,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1271,7 +1589,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1279,7 +1599,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1287,7 +1609,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1295,7 +1619,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1303,7 +1629,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1311,7 +1639,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1319,7 +1649,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1327,7 +1659,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1335,7 +1669,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1343,7 +1679,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1351,7 +1689,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1359,7 +1699,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1367,7 +1709,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1375,7 +1719,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1383,7 +1729,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1391,7 +1739,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1399,7 +1749,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1407,7 +1759,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1415,7 +1769,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1423,7 +1779,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1431,7 +1789,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1439,7 +1799,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1447,7 +1809,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1455,7 +1819,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1463,7 +1829,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1471,7 +1839,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1479,7 +1849,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1487,7 +1859,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1495,7 +1869,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1503,7 +1879,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1511,7 +1889,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1519,7 +1899,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1527,7 +1909,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1535,7 +1919,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1543,7 +1929,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1551,7 +1939,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1559,7 +1949,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1567,7 +1959,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1575,7 +1969,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1583,7 +1979,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1591,7 +1989,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1599,7 +1999,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1607,7 +2009,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1615,7 +2019,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1623,7 +2029,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1631,7 +2039,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1639,7 +2049,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1647,7 +2059,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1655,7 +2069,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1663,7 +2079,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1671,7 +2089,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1679,7 +2099,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1687,7 +2109,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1695,7 +2119,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1703,7 +2129,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1711,7 +2139,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1719,7 +2149,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1727,7 +2159,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1735,7 +2169,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1743,7 +2179,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1751,7 +2189,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1759,7 +2199,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1767,7 +2209,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1775,7 +2219,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1783,7 +2229,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1791,7 +2239,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1799,7 +2249,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1807,7 +2259,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1815,7 +2269,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1823,7 +2279,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1831,7 +2289,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1839,7 +2299,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1847,7 +2309,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1855,7 +2319,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1863,7 +2329,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1871,7 +2339,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1879,7 +2349,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1887,7 +2359,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1895,7 +2369,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1903,7 +2379,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1911,7 +2389,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1919,7 +2399,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1927,7 +2409,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1935,7 +2419,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1943,7 +2429,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1951,7 +2439,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -1959,6 +2449,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -1967,6 +2459,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -1975,6 +2469,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -1983,6 +2479,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -1991,6 +2489,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -1999,6 +2499,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2007,6 +2509,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2015,6 +2519,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2023,6 +2529,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2031,6 +2539,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2039,7 +2549,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "branches.json"
+        "branches.json",
+        "mirror/attachments/links.json",
+        "mirror/branches.json"
       ]
     },
     {
@@ -2047,6 +2559,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2055,6 +2569,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2063,6 +2579,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2071,6 +2589,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2079,6 +2599,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2087,6 +2609,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2095,6 +2619,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2103,6 +2629,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2111,6 +2639,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2119,6 +2649,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2127,6 +2659,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2135,6 +2669,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2143,6 +2679,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2151,6 +2689,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2159,6 +2699,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2167,6 +2709,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2175,6 +2719,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2183,6 +2729,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2191,6 +2739,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2199,6 +2749,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2207,6 +2759,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2215,6 +2769,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2223,7 +2779,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "labels.json"
+        "labels.json",
+        "mirror/attachments/links.json",
+        "mirror/labels.json"
       ]
     },
     {
@@ -2231,7 +2789,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "labels.json"
+        "labels.json",
+        "mirror/attachments/links.json",
+        "mirror/labels.json"
       ]
     },
     {
@@ -2239,7 +2799,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "labels.json"
+        "labels.json",
+        "mirror/attachments/links.json",
+        "mirror/labels.json"
       ]
     },
     {
@@ -2247,7 +2809,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "labels.json"
+        "labels.json",
+        "mirror/attachments/links.json",
+        "mirror/labels.json"
       ]
     },
     {
@@ -2255,7 +2819,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "labels.json"
+        "labels.json",
+        "mirror/attachments/links.json",
+        "mirror/labels.json"
       ]
     },
     {
@@ -2263,7 +2829,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "labels.json"
+        "labels.json",
+        "mirror/attachments/links.json",
+        "mirror/labels.json"
       ]
     },
     {
@@ -2271,7 +2839,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "labels.json"
+        "labels.json",
+        "mirror/attachments/links.json",
+        "mirror/labels.json"
       ]
     },
     {
@@ -2279,7 +2849,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "labels.json"
+        "labels.json",
+        "mirror/attachments/links.json",
+        "mirror/labels.json"
       ]
     },
     {
@@ -2287,7 +2859,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "labels.json"
+        "labels.json",
+        "mirror/attachments/links.json",
+        "mirror/labels.json"
       ]
     },
     {
@@ -2295,6 +2869,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2303,6 +2879,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2311,6 +2889,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2319,6 +2899,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2327,6 +2909,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2335,6 +2919,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2343,6 +2929,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2351,6 +2939,10 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2359,6 +2951,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2367,6 +2961,10 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2375,6 +2973,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2383,6 +2983,10 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2391,6 +2995,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2399,6 +3005,10 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2407,6 +3017,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2415,6 +3027,10 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2423,6 +3039,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2431,6 +3049,10 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2439,6 +3061,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2447,6 +3071,10 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2455,6 +3083,10 @@
       "classification": "github-release-asset-api",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2463,6 +3095,10 @@
       "classification": "github-release-asset-api",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2471,6 +3107,10 @@
       "classification": "github-release-asset-api",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2479,6 +3119,9 @@
       "classification": "github-release-asset-api",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2487,6 +3130,10 @@
       "classification": "github-release-asset-api",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2495,6 +3142,10 @@
       "classification": "github-release-asset-api",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2503,6 +3154,10 @@
       "classification": "github-release-asset-api",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2511,6 +3166,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2519,6 +3176,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2527,6 +3186,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2535,6 +3196,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2543,6 +3206,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2551,6 +3216,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2559,6 +3226,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2567,6 +3236,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2575,6 +3246,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2583,6 +3256,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2591,6 +3266,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2599,6 +3276,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2607,6 +3286,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2615,6 +3296,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2623,6 +3306,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2631,6 +3316,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2639,6 +3326,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2647,6 +3336,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2655,6 +3346,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2663,6 +3356,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -2671,6 +3366,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2679,6 +3376,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2687,6 +3386,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2695,6 +3396,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2703,6 +3406,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2711,6 +3416,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2719,6 +3426,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -2727,6 +3436,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2735,6 +3446,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2743,6 +3456,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2751,6 +3466,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2759,6 +3476,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2767,6 +3486,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2775,6 +3496,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/tags.json",
         "tags.json"
       ]
     },
@@ -2783,7 +3506,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2791,7 +3516,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2799,7 +3526,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2807,7 +3536,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2815,7 +3546,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2823,7 +3556,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2831,7 +3566,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2839,7 +3576,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2847,7 +3586,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2855,7 +3596,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2863,7 +3606,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2871,7 +3616,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2879,7 +3626,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2887,7 +3636,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2895,7 +3646,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2903,7 +3656,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2911,7 +3666,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2919,7 +3676,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2927,7 +3686,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2935,7 +3696,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2943,7 +3706,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2951,7 +3716,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2959,7 +3726,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2967,7 +3736,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2975,7 +3746,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2983,7 +3756,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2991,7 +3766,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -2999,7 +3776,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3007,7 +3786,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3015,7 +3796,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3023,7 +3806,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3031,7 +3816,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3039,7 +3826,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3047,7 +3836,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3055,7 +3846,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3063,7 +3856,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3071,7 +3866,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3079,7 +3876,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3087,7 +3886,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3095,7 +3896,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3103,7 +3906,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3111,7 +3916,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3119,7 +3926,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3127,7 +3936,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3135,7 +3946,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3143,7 +3956,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3151,7 +3966,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3159,7 +3976,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3167,7 +3986,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3175,7 +3996,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3183,7 +4006,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3191,7 +4016,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3199,7 +4026,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3207,7 +4036,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3215,7 +4046,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3223,7 +4056,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3231,7 +4066,109 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Xihuan520/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
       ]
     },
     {
@@ -3239,7 +4176,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3247,7 +4186,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3255,7 +4196,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3263,7 +4206,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3271,7 +4216,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3279,7 +4226,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3287,7 +4236,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3295,7 +4246,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3303,7 +4256,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3311,7 +4266,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3319,7 +4276,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3327,7 +4286,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3335,7 +4296,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3343,7 +4306,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3351,7 +4316,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3359,7 +4326,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3367,7 +4336,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3375,7 +4346,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3383,7 +4356,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3391,7 +4366,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3400,6 +4377,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3409,6 +4389,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3418,6 +4401,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3427,6 +4413,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3436,6 +4425,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3445,6 +4437,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3454,6 +4449,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3463,6 +4461,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3472,6 +4473,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3481,6 +4485,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3489,7 +4496,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3497,7 +4506,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3505,7 +4516,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3513,7 +4526,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3521,7 +4536,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3529,7 +4546,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3537,7 +4556,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3545,7 +4566,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3553,7 +4576,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3561,7 +4586,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3570,6 +4597,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3580,6 +4611,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3590,6 +4625,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3600,6 +4639,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3610,6 +4653,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3620,6 +4667,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3630,6 +4681,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3640,6 +4695,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3650,6 +4709,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3660,6 +4723,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3669,7 +4736,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3677,7 +4746,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3685,7 +4756,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3693,7 +4766,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3701,7 +4776,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3709,7 +4786,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3717,7 +4796,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3725,7 +4806,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3733,7 +4816,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3741,7 +4826,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3749,7 +4836,9 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3758,6 +4847,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3767,7 +4860,9 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3776,6 +4871,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3784,7 +4882,9 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3792,7 +4892,9 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3800,7 +4902,9 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3808,7 +4912,19 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
+      ]
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/85993709?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
       ]
     },
     {
@@ -3816,7 +4932,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "mirror/attachments/links.json"
       ]
     },
     {
@@ -3824,7 +4941,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf"
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
+        "mirror/attachments/links.json"
       ]
     },
     {
@@ -3832,7 +4950,9 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "mirror/attachments/links.json",
+        "uniknect-micropython-mirror/manifest.json"
       ]
     },
     {
@@ -3840,7 +4960,29 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "tools/Thonny-4.1.7.zip"
+        "mirror/attachments/links.json",
+        "mirror/scripts/restore_lfs.py",
+        "uniknect-micropython-mirror/restore_lfs.py"
+      ]
+    },
+    {
+      "url": "https://github.com/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "mirror/scripts/build_final_report.py",
+        "mirror/scripts/mirror_archive.py",
+        "uniknect-micropython-mirror/build_final_report.py",
+        "uniknect-micropython-mirror/mirror_archive.py"
+      ]
+    },
+    {
+      "url": "https://github.com/$",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "mirror/scripts/run-uniknect-mirror.sh",
+        "uniknect-micropython-mirror/run-uniknect-mirror.sh"
       ]
     },
     {
@@ -3848,7 +4990,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3856,7 +5000,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3864,7 +5010,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3872,7 +5020,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3880,7 +5030,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3888,7 +5040,19 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
       ]
     },
     {
@@ -3896,7 +5060,102 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        ".tmp-tool-results/bash-live-2964585485.txt"
+        ".tmp-tool-results/bash-live-2964585485.txt",
+        "MIRROR-FINAL.md",
+        "MIRROR.md",
+        "mirror/MIRROR-FINAL.md",
+        "mirror/attachments/links.json",
+        "uniknect-micropython-mirror/MIRROR-FINAL.md",
+        "uniknect-micropython-mirror/MIRROR.md",
+        "uniknect-micropython-mirror/last-run.log"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/uniknect-micropython.git",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        ".tmp-tool-results/bash-live-2964585485.txt",
+        ".tmp-tool-results/bash-live-4209588592.txt",
+        "uniknect-micropython-mirror/last-run.log"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/uniknect-micropython/releases/download/archive-20270101-034947/RELEASE-NOTES.md",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/uniknect-micropython/releases/download/archive-20270101-034947/SHA256SUMS.txt",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/uniknect-micropython/releases/download/archive-20270101-034947/uniknect-micropython-all-refs-20270101-034947.bundle",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/uniknect-micropython/releases/download/archive-20270101-034947/uniknect-micropython-mirror-metadata-20270101-034947.tar.gz",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/uniknect-micropython/releases/download/archive-20270101-034947/uniknect-micropython-source-20270101-034947.tar.gz",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/uniknect-micropython/releases/tag/archive-20270101-034947",
+      "classification": "mirror-self-url",
+      "downloadable": false,
+      "sources": [
+        ".tmp-tool-results/bash-live-2964585485.txt",
+        "MIRROR-FINAL.md",
+        "MIRROR.md",
+        "archive-release.json",
+        "mirror/MIRROR-FINAL.md",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/MIRROR-FINAL.md",
+        "uniknect-micropython-mirror/MIRROR.md",
+        "uniknect-micropython-mirror/RESULT.json",
+        "uniknect-micropython-mirror/archive-release.json",
+        "uniknect-micropython-mirror/last-run.log"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/uniknect-micropython\\n-",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
       ]
     },
     {
@@ -3904,7 +5163,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3912,7 +5173,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3920,7 +5183,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3928,7 +5193,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3936,7 +5203,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3944,7 +5213,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3953,6 +5224,9 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -3961,7 +5235,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3969,7 +5245,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3977,7 +5255,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -3986,6 +5266,10 @@
       "downloadable": false,
       "sources": [
         "contributors.json",
+        "mirror/attachments/links.json",
+        "mirror/contributors.json",
+        "mirror/releases.json",
+        "mirror/repository.json",
         "releases.json",
         "repository.json"
       ]
@@ -3995,7 +5279,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "mirror/attachments/links.json"
       ]
     },
     {
@@ -4004,6 +5289,7 @@
       "downloadable": false,
       "sources": [
         "README.md",
+        "mirror/attachments/links.json",
         "release/README.md"
       ]
     },
@@ -4012,7 +5298,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf"
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
+        "mirror/attachments/links.json"
       ]
     },
     {
@@ -4020,6 +5307,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4029,7 +5318,16 @@
       "downloadable": false,
       "sources": [
         ".tmp-tool-results/bash-live-2964585485.txt",
-        "repository.json"
+        ".tmp-tool-results/bash-live-4209588592.txt",
+        "MIRROR-FINAL.md",
+        "MIRROR.md",
+        "mirror/MIRROR-FINAL.md",
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
+        "repository.json",
+        "uniknect-micropython-mirror/MIRROR-FINAL.md",
+        "uniknect-micropython-mirror/MIRROR.md",
+        "uniknect-micropython-mirror/last-run.log"
       ]
     },
     {
@@ -4037,6 +5335,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/repository.json",
         "repository.json"
       ]
     },
@@ -4045,6 +5345,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/wiki-clone.log",
         "wiki-clone.log"
       ]
     },
@@ -4053,6 +5355,9 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4061,6 +5366,9 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4069,6 +5377,9 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4077,6 +5388,9 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4085,6 +5399,9 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4093,6 +5410,9 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4101,6 +5421,9 @@
       "classification": "github-attachment",
       "downloadable": true,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4109,6 +5432,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4117,6 +5442,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4125,6 +5452,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4133,6 +5462,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4141,6 +5472,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4149,6 +5482,8 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4157,7 +5492,19 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython\\n-",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
       ]
     },
     {
@@ -4165,7 +5512,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -4173,7 +5522,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -4181,7 +5532,9 @@
       "classification": "github-reference",
       "downloadable": false,
       "sources": [
-        "forks.json"
+        "forks.json",
+        "mirror/attachments/links.json",
+        "mirror/forks.json"
       ]
     },
     {
@@ -4189,6 +5542,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/cloud/GEN-1 Pro快速接入艾络迅云平台文档.pdf"
       ]
     },
@@ -4197,7 +5551,27 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/lcd/LCD-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "https://media.githubusercontent.com/media/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "mirror/scripts/restore_lfs.py",
+        "uniknect-micropython-mirror/restore_lfs.py"
+      ]
+    },
+    {
+      "url": "https://uploads.github.com/repos/Xihuan520/uniknect-micropython/releases/505775623/assets",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "archive-release.json",
+        "mirror/archive-release.json",
+        "uniknect-micropython-mirror/archive-release.json"
       ]
     },
     {
@@ -4205,6 +5579,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4213,6 +5589,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4221,6 +5599,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4229,6 +5609,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4237,6 +5619,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4245,6 +5629,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4253,6 +5639,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/releases.json",
         "releases.json"
       ]
     },
@@ -4261,6 +5649,7 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
+        "mirror/attachments/links.json",
         "modules/sms/sms.py"
       ]
     },
@@ -4269,7 +5658,10 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "mirror/attachments/links.json",
+        "uniknect-micropython-mirror/failures.json",
+        "uniknect-micropython-mirror/manifest.json"
       ]
     },
     {
@@ -4277,7 +5669,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "mirror/attachments/links.json"
       ]
     },
     {
@@ -4285,7 +5678,8 @@
       "classification": "external-url",
       "downloadable": false,
       "sources": [
-        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "mirror/attachments/links.json"
       ]
     },
     {

@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-12-31T19:54:17.156270+00:00",
+  "upstream": "quectel-develop/uniknect-micropython",
+  "branch": "master",
+  "lfs_files": 1,
+  "ok": 1,
+  "failed": 0,
+  "objects": [
+    {
+      "path": "tools/Thonny-4.1.7.zip",
+      "expected_sha256": "cfad85ec310e2fd7391eaa5df0e17a2be0ff118a8613c99322bfa9b5ca65dbfd",
+      "expected_size": 40352033,
+      "bytes": 40352033,
+      "sha256": "cfad85ec310e2fd7391eaa5df0e17a2be0ff118a8613c99322bfa9b5ca65dbfd",
+      "ok": true,
+      "status": "downloaded",
+      "error": null,
+      "fetched_at": "2026-12-31T19:54:13.575892+00:00",
+      "cache": false
+    }
+  ]
+}

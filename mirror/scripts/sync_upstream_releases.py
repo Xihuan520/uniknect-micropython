@@ -58,7 +58,7 @@ def gh_json(url: str, method: str = "GET", body: dict[str, Any] | None = None) -
     raise RuntimeError(last)
 
 
-def download_asset(asset: dict[str, Any], dest: Path, token: str) -> dict[str, Any]:
+def download_asset(asset: dict[str, Any], dest: Path) -> dict[str, Any]:
     dest.parent.mkdir(parents=True, exist_ok=True)
     part = dest.with_suffix(dest.suffix + ".part")
     expected_size = int(asset.get("size") or 0)
@@ -66,30 +66,30 @@ def download_asset(asset: dict[str, Any], dest: Path, token: str) -> dict[str, A
         return {"path": str(dest), "bytes": dest.stat().st_size, "sha256": sha256(dest),
                 "cached": True, "downloaded_at": now()}
 
-    url = f"https://api.github.com/repos/{asset['_upstream']}/releases/assets/{asset['id']}"
-    req = urllib.request.Request(url, headers={
-        "Authorization": f"Bearer {token}",
-        "Accept": "application/octet-stream",
-        "User-Agent": "uniknect-full-mirror/1.0",
-    })
+    url = f"repos/{asset['_upstream']}/releases/assets/{asset['id']}"
+    last = ""
     for attempt in range(5):
         try:
-            with urllib.request.urlopen(req, timeout=300) as r, part.open("wb") as out:
-                while True:
-                    chunk = r.read(1024 * 1024)
-                    if not chunk:
-                        break
-                    out.write(chunk)
+            if part.exists():
+                part.unlink()
+            p = subprocess.run(
+                ["gh", "api", "-H", "Accept: application/octet-stream", url, "--output", str(part)],
+                text=True, capture_output=True,
+            )
+            if p.returncode != 0:
+                last = (p.stdout + p.stderr).strip()
+                raise RuntimeError(last)
             if expected_size and part.stat().st_size != expected_size:
                 raise IOError(f"size mismatch: got {part.stat().st_size}, expected {expected_size}")
             part.replace(dest)
             return {"path": str(dest), "bytes": dest.stat().st_size, "sha256": sha256(dest),
                     "cached": False, "downloaded_at": now()}
         except Exception as e:  # noqa: BLE001
+            last = str(e)
             if attempt == 4:
                 raise
             time.sleep(min(2 ** (attempt + 1), 30))
-    raise RuntimeError("unreachable")
+    raise RuntimeError(last or "unreachable")
 
 
 def upload_asset(tag: str, path: Path, target: str) -> None:
@@ -138,7 +138,6 @@ def main() -> int:
     else:
         releases = gh_json(f"repos/{args.upstream}/releases?per_page=100")
 
-    token = run(["gh", "auth", "token"]).stdout.strip()
     summary = {"generated_at": now(), "upstream": args.upstream, "target": args.target,
                "releases": [], "assets": {"source": 0, "downloaded": 0, "uploaded": 0,
                                           "skipped_same_size": 0, "preserved_conflicts": 0,
@@ -182,7 +181,7 @@ def main() -> int:
             original_name = src_asset.get("name") or f"asset-{src_asset.get('id')}"
             local = tag_dir / safe_filename(original_name)
             try:
-                dl = download_asset({**src_asset, "_upstream": args.upstream}, local, token)
+                dl = download_asset({**src_asset, "_upstream": args.upstream}, local)
                 if not dl.get("cached"):
                     summary["assets"]["downloaded"] += 1
             except Exception as e:  # noqa: BLE001

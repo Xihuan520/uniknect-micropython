@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T19:50:51.723674+00:00",
-  "source_files_scanned": 96,
-  "urls_total": 517,
+  "generated_at": "2026-12-31T19:54:34.731551+00:00",
+  "source_files_scanned": 160,
+  "urls_total": 552,
   "candidate_attachments": 21,
   "downloaded_or_cached": 8,
   "failed": 13,
@@ -12,24 +12,32 @@
       "url_sha1_16": "a63d813023d3ae2c",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
       "local_path": "files/a63d813023d3ae2c-assets",
       "bytes": 0,
       "sha256": null,
-      "status": 415,
+      "status": 403,
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.000470+00:00",
-      "error": "HTTP 415: Unsupported Media Type"
+      "fetched_at": "2026-12-31T19:54:33.457260+00:00",
+      "error": "HTTP 403: Forbidden"
     },
     {
       "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/300101910/assets",
       "url_sha1_16": "943e72bb5ba1d3d8",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -40,7 +48,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.002288+00:00",
+      "fetched_at": "2026-12-31T19:54:33.458169+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -48,24 +56,32 @@
       "url_sha1_16": "448ec84d2bb31783",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
       "local_path": "files/448ec84d2bb31783-assets",
       "bytes": 0,
       "sha256": null,
-      "status": 415,
+      "status": 403,
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.003032+00:00",
-      "error": "HTTP 415: Unsupported Media Type"
+      "fetched_at": "2026-12-31T19:54:33.460811+00:00",
+      "error": "HTTP 403: Forbidden"
     },
     {
       "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/330681979/assets",
       "url_sha1_16": "26bf005306b990c3",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -76,7 +92,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.003657+00:00",
+      "fetched_at": "2026-12-31T19:54:33.462978+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -84,24 +100,32 @@
       "url_sha1_16": "41afeeea1fb75c40",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
       "local_path": "files/41afeeea1fb75c40-assets",
       "bytes": 0,
       "sha256": null,
-      "status": 415,
+      "status": 403,
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.004414+00:00",
-      "error": "HTTP 415: Unsupported Media Type"
+      "fetched_at": "2026-12-31T19:54:33.463821+00:00",
+      "error": "HTTP 403: Forbidden"
     },
     {
       "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/342656083/assets",
       "url_sha1_16": "f5117a352c66b630",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -112,7 +136,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.005410+00:00",
+      "fetched_at": "2026-12-31T19:54:33.465889+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -120,6 +144,10 @@
       "url_sha1_16": "ec51e3d62c64234c",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -130,7 +158,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.459353+00:00",
+      "fetched_at": "2026-12-31T19:54:33.967480+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -138,6 +166,10 @@
       "url_sha1_16": "68c6beb618c6fe97",
       "classification": "github-release-asset-api",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -148,7 +180,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.469228+00:00",
+      "fetched_at": "2026-12-31T19:54:34.008799+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -156,6 +188,10 @@
       "url_sha1_16": "179420e29edc5f5e",
       "classification": "github-release-asset-api",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -166,7 +202,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.523059+00:00",
+      "fetched_at": "2026-12-31T19:54:34.032674+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -174,6 +210,10 @@
       "url_sha1_16": "7e77dd996b2cbc22",
       "classification": "github-release-asset-api",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -184,7 +224,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.584811+00:00",
+      "fetched_at": "2026-12-31T19:54:34.046633+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -192,6 +232,9 @@
       "url_sha1_16": "935754b8bbe83e15",
       "classification": "github-release-asset-api",
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -199,17 +242,22 @@
       "bytes": 7350776,
       "sha256": "3564079b6f0b8606d34b60ef007a92c9e0116345950674fe9ab185becc8d030b",
       "status": 200,
-      "content_type": "application/octet-stream",
-      "attempts": 1,
+      "content_type": null,
+      "attempts": 0,
       "ok": true,
-      "fetched_at": "2026-12-31T19:50:47.623773+00:00",
-      "error": null
+      "fetched_at": "2026-12-31T19:54:34.067279+00:00",
+      "error": null,
+      "cached": true
     },
     {
       "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/436848882",
       "url_sha1_16": "535fc1db60ce9959",
       "classification": "github-release-asset-api",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -220,7 +268,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.674793+00:00",
+      "fetched_at": "2026-12-31T19:54:34.054324+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -228,6 +276,10 @@
       "url_sha1_16": "cf33cee4c0925dfb",
       "classification": "github-release-asset-api",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -238,7 +290,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.888961+00:00",
+      "fetched_at": "2026-12-31T19:54:34.067488+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -246,6 +298,10 @@
       "url_sha1_16": "a85e5ff4d5c0fef3",
       "classification": "github-release-asset-api",
       "sources": [
+        "mirror/attachments/failures.json",
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -256,7 +312,7 @@
       "content_type": null,
       "attempts": 1,
       "ok": false,
-      "fetched_at": "2026-12-31T19:50:47.923850+00:00",
+      "fetched_at": "2026-12-31T19:54:34.356541+00:00",
       "error": "HTTP 403: Forbidden"
     },
     {
@@ -264,6 +320,9 @@
       "url_sha1_16": "5590576c0b165015",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -271,17 +330,21 @@
       "bytes": 2557897,
       "sha256": "d0c27e31365ee4d6a4285ebd85ad420bf2995fb3f018d2023ff7582f1bd9fa66",
       "status": 200,
-      "content_type": "application/octet-stream",
-      "attempts": 1,
+      "content_type": null,
+      "attempts": 0,
       "ok": true,
-      "fetched_at": "2026-12-31T19:50:47.980520+00:00",
-      "error": null
+      "fetched_at": "2026-12-31T19:54:34.412293+00:00",
+      "error": null,
+      "cached": true
     },
     {
       "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323.elf",
       "url_sha1_16": "1ace2f13d8c90d35",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -289,17 +352,21 @@
       "bytes": 7003448,
       "sha256": "de00cdcb7ddabcffdf2f893c30d25e32171f44722c2cb73fae2f45693906b504",
       "status": 200,
-      "content_type": "application/octet-stream",
-      "attempts": 1,
+      "content_type": null,
+      "attempts": 0,
       "ok": true,
-      "fetched_at": "2026-12-31T19:50:47.981993+00:00",
-      "error": null
+      "fetched_at": "2026-12-31T19:54:34.419325+00:00",
+      "error": null,
+      "cached": true
     },
     {
       "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402.elf",
       "url_sha1_16": "178f000523671b03",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -307,17 +374,21 @@
       "bytes": 7237128,
       "sha256": "15c0374c4ff926f343426185bb3d62fef314b4911734fec9c79b846119fd2282",
       "status": 200,
-      "content_type": "application/octet-stream",
-      "attempts": 1,
+      "content_type": null,
+      "attempts": 0,
       "ok": true,
-      "fetched_at": "2026-12-31T19:50:48.054361+00:00",
-      "error": null
+      "fetched_at": "2026-12-31T19:54:34.438307+00:00",
+      "error": null,
+      "cached": true
     },
     {
       "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528.elf",
       "url_sha1_16": "b71192c14a130500",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -325,17 +396,21 @@
       "bytes": 7350776,
       "sha256": "3564079b6f0b8606d34b60ef007a92c9e0116345950674fe9ab185becc8d030b",
       "status": 200,
-      "content_type": "application/octet-stream",
-      "attempts": 1,
+      "content_type": null,
+      "attempts": 0,
       "ok": true,
-      "fetched_at": "2026-12-31T19:50:48.322377+00:00",
-      "error": null
+      "fetched_at": "2026-12-31T19:54:34.425796+00:00",
+      "error": null,
+      "cached": true
     },
     {
       "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603.elf",
       "url_sha1_16": "81ce310383962217",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -343,17 +418,21 @@
       "bytes": 7385932,
       "sha256": "8ab165013f8d1d66680d8dce7a0ce9281de7a984042c139af3d29c5e90b204bf",
       "status": 200,
-      "content_type": "application/octet-stream",
-      "attempts": 1,
+      "content_type": null,
+      "attempts": 0,
       "ok": true,
-      "fetched_at": "2026-12-31T19:50:48.329209+00:00",
-      "error": null
+      "fetched_at": "2026-12-31T19:54:34.432085+00:00",
+      "error": null,
+      "cached": true
     },
     {
       "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622.elf",
       "url_sha1_16": "882c29a0a97af792",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -361,17 +440,21 @@
       "bytes": 7548356,
       "sha256": "2346aad1b274dcb982a9de4ac69e498a4bbfd2ca7bb52944e88584e547405054",
       "status": 200,
-      "content_type": "application/octet-stream",
-      "attempts": 1,
+      "content_type": null,
+      "attempts": 0,
       "ok": true,
-      "fetched_at": "2026-12-31T19:50:49.769505+00:00",
-      "error": null
+      "fetched_at": "2026-12-31T19:54:34.438642+00:00",
+      "error": null,
+      "cached": true
     },
     {
       "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721.elf",
       "url_sha1_16": "10dc1517c19de225",
       "classification": "github-attachment",
       "sources": [
+        "mirror/attachments/links.json",
+        "mirror/attachments/manifest.json",
+        "mirror/releases.json",
         "releases.json"
       ],
       "labels": [],
@@ -379,11 +462,12 @@
       "bytes": 7544956,
       "sha256": "be9baac5e4a263290f131b959f8af4d16cd0f6b3656fb36236214d936a217dfc",
       "status": 200,
-      "content_type": "application/octet-stream",
-      "attempts": 1,
+      "content_type": null,
+      "attempts": 0,
       "ok": true,
-      "fetched_at": "2026-12-31T19:50:49.854326+00:00",
-      "error": null
+      "fetched_at": "2026-12-31T19:54:34.446097+00:00",
+      "error": null,
+      "cached": true
     }
   ]
 }

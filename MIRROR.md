@@ -1,72 +1,73 @@
-# quectel-develop/uniknect-micropython 完整镜像报告（20270101-034947）
+# quectel-develop/uniknect-micropython 完整镜像说明
 
-- 生成时间：2027-01-01 03:51:38 +0800
-- 上游仓库：https://github.com/quectel-develop/uniknect-micropython
+- 生成时间：2027-01-01 03:58:31 +0800（CST）
+- 上游：https://github.com/quectel-develop/uniknect-micropython
 - 目标仓库：https://github.com/Xihuan520/uniknect-micropython
-- 默认分支：`master`；上游提交：`8f8a66f20c29fc6b376bcefd91486bd30d8a9a3d`
-- 归档 Release：https://github.com/Xihuan520/uniknect-micropython/releases/tag/archive-20270101-034947
-- 总体状态：**finalizing**；校验通过：**尚未执行**
+- 镜像提交：`8f8a66f20c29fc6b376bcefd91486bd30d8a9a3d`
+- 归档 Release：https://github.com/Xihuan520/uniknect-micropython/releases
 
-## 1. Git、Issue 与协作数据
+## 1. 采集结果
 
 | 项目 | 数量 |
 | --- | ---: |
 | 分支 | 1 |
 | 标签 | 7 |
 | Issue | 0 |
-| Pull Request | 0 |
-| Issue 评论 | 0 |
+| PR | 0 |
+| 评论 | 0 |
 | PR Review | 0 |
 | Review 评论 | 0 |
 | 时间线事件 | 0 |
-| 上游 Release | 7 |
-| 上游 Release 资产 | 7 |
-| 仓库文件校验记录 | 77 |
-| 元数据采集错误 | 0 |
+| Release | 7 |
+| Release 资产 | 7 |
+| Fork | 6 |
+| Contributor | 2 |
+| Label | 9 |
+| Milestone | 0 |
+| Commit 评论 | 0 |
+| Actions 运行 | 0 |
 
-## 2. 附件、LFS 与外部文件
+## 2. 附件与外部链接
 
-- 源码/Wiki/协作 JSON 扫描文件：96 个。
-- 提取 URL：517 条；可下载候选：21 个。
-- GitHub 托管附件成功/缓存：8；失败：13；总大小：51.48MiB。
-- 第三方直链文件候选：2；成功/缓存：1；失败：1；总大小：143.47KiB。
-- Git LFS 对象：未执行；大小 `0`；SHA-256 `未生成`；校验：**未通过/未执行**。
-- 所有原始 URL、来源文件、HTTP 状态、尝试次数和错误见：
-  - `mirror/attachments/links.json`
-  - `mirror/attachments/manifest.json`
-  - `mirror/attachments/failures.json`
-  - `mirror/external-downloads/manifest.json`
-  - `mirror/lfs-objects/lfs-verification.json`
+- 扫描源码/Wiki/协作 JSON 文件：160 个。
+- 提取 URL：552 条；可下载附件候选：21 个。
+- 成功或缓存：8 个；失败：13 个。
+- 下载附件总大小：51.48MiB。
+- 所有 URL、分类、来源文件和失败原因见 `mirror/attachments/links.json`、`mirror/attachments/manifest.json` 与 `mirror/attachments/failures.json`。
+- 第三方普通网页链接不会被当作仓库附件整体抓取；GitHub 托管图片、Release 资产、仓库文件、Issue/PR 附件和 API 资产会尝试下载。
 
-## 3. 上游 Release 同步
+## 3. Wiki 与其他功能
 
-- 源 Release：0 个；源资产：0 个。
-- 新上传：0；相同大小跳过：0；冲突保留旧资产并另存：0；失败：0。
-
-| Tag | 操作 | 目标资产数 |
-| --- | --- | ---: |
-| - | - | - |
-
-目标端旧 Release 和旧附件均未删除。若同名资产大小不同，会保留原文件，并把新文件命名为 `<原名>.sha256-<前10位>`。
+- Wiki 克隆状态：`not-run`。
+- GitHub Pages：未启用或无权限访问。
+- Discussions：上游仓库元数据显示未启用。
+- 原始 Git 引用（含可能存在的 `refs/pull/*`）保存在本地 bare 仓库和全量 bundle 中；GitHub 不允许直接推送 `refs/pull/*`，因此若有 PR，会额外映射为 `pr/N` 与 `pr/N-merge` 分支。
 
 ## 4. 完整性校验
 
-- 最终远端下载校验将在归档 Release 上传后写入 `mirror/VERIFY.json`。
+- 远端下载校验将在 Release 上传后写入 `mirror/VERIFY.json`。
 
-## 5. 下载/同步失败明细
+## 5. 元数据目录
 
-| 位置 | 文件 | 阶段 | 错误 |
-| --- | --- | --- | --- |
-| external | `cp210x_universal_windows_driver.zip` | download | HTTP 403: Forbidden |
+```text
+mirror/
+├── repository.json, releases.json, labels.json, ...
+├── issues/、pulls/、comments/、reviews/、timeline/
+├── attachments/（links/manifest/failures/files）
+├── actions-runs.json、actions-workflows.json
+├── wiki/（若 Wiki 已初始化）
+├── STATS.json、collection-errors.json、remote-refs.txt
+└── VERIFY.json（上传后的远端校验）
+```
 
-## 7. 复跑与恢复
+## 6. 复跑与恢复
 
 ```bash
-bash mirror/scripts/run-uniknect-mirror.sh 20270101-034947
+bash scripts/extend_full_mirror.sh
 sha256sum -c SHA256SUMS.txt
 git bundle verify uniknect-micropython-all-refs-*.bundle
 ```
 
-## 8. 版权说明
+## 7. 说明
 
-源代码、文档、固件和许可证的版权归原作者及相关权利人所有；本镜像仅用于开源备份、离线审计和灾备恢复。脚本不执行强制推送、Git prune、Release 资产删除或历史文件清理。需要登录、付费或人机验证的第三方资源若无法自动取得，会保留 HTTP 错误和来源 URL，不伪造文件。
+本归档仅用于开源项目备份、审计和离线恢复；源代码、许可证和版权归原作者所有。脚本不执行 `git push --force`、`git push --mirror`、`git prune`、Release 资产删除或旧文件清理。若上游内容已被删除、附件签名过期或 Actions 日志超过保留期，会保留 HTTP 状态与错误信息，不伪造文件。

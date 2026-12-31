@@ -575,7 +575,8 @@ def write_reports(args: argparse.Namespace) -> None:
             f"- Git 引用比对：本地 {gv.get('local_count', '?')} 条、远端 {gv.get('remote_count', '?')} 条；"
             f"不一致 {len(gv.get('mismatches', []))} 条，"
             f"仅本地 {len(gv.get('missing_remote', []))} 条，"
-            f"仅远端 {len(gv.get('extra_remote', []))} 条。",
+            f"仅远端 {len(gv.get('extra_remote', []))} 条；"
+            f"目标端镜像提交为上游后代 {len(gv.get('ancestor_commits', []))} 条。",
             f"- 校验和：{cs.get('ok', 0)} 个通过，失败 {len(cs.get('failed', []))} 个，"
             f"缺失 {len(cs.get('missing', []))} 个。",
             f"- Release 资产：本地 {ra.get('local_count', 0)} 个、"
@@ -678,6 +679,15 @@ def verify_archive(args: argparse.Namespace) -> None:
         {"ref": ref, "local": local[ref], "remote": remote[ref]}
         for ref in sorted(local.keys() & remote.keys()) if local[ref] != remote[ref]
     ]
+    # 镜像元数据提交会让目标默认分支成为上游提交的后代，这不是引用分叉。
+    ancestor_commits: list[dict[str, str]] = []
+    for item in list(mismatches):
+        rc, _, _ = run_git(
+            ["merge-base", "--is-ancestor", item["local"], item["remote"]], cwd=bare
+        )
+        if rc == 0:
+            mismatches.remove(item)
+            ancestor_commits.append(item)
     # 以下为镜像流程生成的预期引用：PR 映射分支、分叉保护分支、
     # 元数据归档分支与归档 Release 标签（远端清单可能在建标前生成）。
     def is_mirror_generated(ref: str) -> bool:
@@ -738,7 +748,7 @@ def verify_archive(args: argparse.Namespace) -> None:
         "git": {
             "local_count": len(local), "remote_count": len(remote),
             "mismatches": mismatches, "missing_remote": missing_remote,
-            "extra_remote": extra_remote,
+            "extra_remote": extra_remote, "ancestor_commits": ancestor_commits,
         },
         "checksums": {
             "ok": len(checksum_ok), "failed": checksum_failed,
