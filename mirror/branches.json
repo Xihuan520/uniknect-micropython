@@ -1,0 +1,10 @@
+[
+  {
+    "name": "master",
+    "commit": {
+      "sha": "8f8a66f20c29fc6b376bcefd91486bd30d8a9a3d",
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/8f8a66f20c29fc6b376bcefd91486bd30d8a9a3d"
+    },
+    "protected": false
+  }
+]

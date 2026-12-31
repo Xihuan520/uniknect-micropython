@@ -1,0 +1,72 @@
+[
+  {
+    "name": "UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
+    "zipball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
+    "tarball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
+    "commit": {
+      "sha": "a7a278bdd7cb26f7b546a5b76dd2a77ff2ca0f9a",
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/a7a278bdd7cb26f7b546a5b76dd2a77ff2ca0f9a"
+    },
+    "node_id": "REF_kwDORGv1ndoAOXJlZnMvdGFncy9VbmlLbmVjdF9NaWNyb1B5dGhvbl9GNDEzWkhfdjEuNi4wX0JldGEyMDI2MDcyMQ"
+  },
+  {
+    "name": "UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
+    "zipball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
+    "tarball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
+    "commit": {
+      "sha": "1597907b90a312882a89d3330300b3f94626c609",
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/1597907b90a312882a89d3330300b3f94626c609"
+    },
+    "node_id": "REF_kwDORGv1ndoAOXJlZnMvdGFncy9VbmlLbmVjdF9NaWNyb1B5dGhvbl9GNDEzWkhfdjEuNS4wX0JldGEyMDI2MDYyMg"
+  },
+  {
+    "name": "UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
+    "zipball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
+    "tarball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
+    "commit": {
+      "sha": "df198f55f3f7b9fce13070cef133681d14fdaf25",
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/df198f55f3f7b9fce13070cef133681d14fdaf25"
+    },
+    "node_id": "REF_kwDORGv1ndoAOXJlZnMvdGFncy9VbmlLbmVjdF9NaWNyb1B5dGhvbl9GNDEzWkhfdjEuNC4wX0JldGEyMDI2MDYwMw"
+  },
+  {
+    "name": "UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
+    "zipball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
+    "tarball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
+    "commit": {
+      "sha": "e06799a693eb93c65c43f2f26960711707537409",
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/e06799a693eb93c65c43f2f26960711707537409"
+    },
+    "node_id": "REF_kwDORGv1ndoAOXJlZnMvdGFncy9VbmlLbmVjdF9NaWNyb1B5dGhvbl9GNDEzWkhfdjEuMy4wX0JldGEyMDI2MDUyOA"
+  },
+  {
+    "name": "UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
+    "zipball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
+    "tarball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
+    "commit": {
+      "sha": "716bfe4497e54b7fd25605be6a59012f1ce7c2ef",
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/716bfe4497e54b7fd25605be6a59012f1ce7c2ef"
+    },
+    "node_id": "REF_kwDORGv1ndoAOXJlZnMvdGFncy9VbmlLbmVjdF9NaWNyb1B5dGhvbl9GNDEzWkhfdjEuMi4wX0JldGEyMDI2MDQwMg"
+  },
+  {
+    "name": "UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
+    "zipball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
+    "tarball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
+    "commit": {
+      "sha": "fcb939ccab6a0fd3c730ecf19f295607c31c6ec9",
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/fcb939ccab6a0fd3c730ecf19f295607c31c6ec9"
+    },
+    "node_id": "REF_kwDORGv1ndoAOXJlZnMvdGFncy9VbmlLbmVjdF9NaWNyb1B5dGhvbl9GNDEzWkhfdjEuMS4wX0JldGEyMDI2MDMyMw"
+  },
+  {
+    "name": "UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
+    "zipball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
+    "tarball_url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
+    "commit": {
+      "sha": "25cacd9e81d409bc677f3d74325ccb53acf88ffe",
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/25cacd9e81d409bc677f3d74325ccb53acf88ffe"
+    },
+    "node_id": "REF_kwDORGv1ndoAOXJlZnMvdGFncy9VbmlLbmVjdF9NaWNyb1B5dGhvbl9GNDEzWkhfdjEuMC4wX0JldGEyMDI2MDEzMA"
+  }
+]

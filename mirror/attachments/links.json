@@ -1,0 +1,4324 @@
+{
+  "generated_at": "2026-12-31T19:50:51.723704+00:00",
+  "total_urls": 517,
+  "candidate_attachments": 21,
+  "links": [
+    {
+      "url": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000KNJ",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf"
+      ]
+    },
+    {
+      "url": "\u0003(&T",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/mqtt/MQTT客户端API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "\u0005ȏ\u0001|--A.~J",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/peripherals/外设API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "\u0010L\u0014",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "\u001atLą\\Zv\u0000\u00079\u0000e4#4G£",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/peripherals/外设API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "#?\bA",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf"
+      ]
+    },
+    {
+      "url": "&uu0",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/figures/HW_UniKnect_Gen1_PRO.png"
+      ]
+    },
+    {
+      "url": ",\u0010\u0004C4\u001b6=@X\u0010A/-̌?\u0014$a,\u0005m9Їk\u00185&L",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/cloud/移远物联网SDK-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "./LICENSE",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "README.md"
+      ]
+    },
+    {
+      "url": "./docs",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "README.md"
+      ]
+    },
+    {
+      "url": "./docs/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "README.md"
+      ]
+    },
+    {
+      "url": "3\u0007",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "Ek\u0000!bBTF(|ƍ[j$0aKQ-\u0016;\u001ac\u0006:ގ`A!z只!D15[$E",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/schematics/MB1137.pdf"
+      ]
+    },
+    {
+      "url": "F$0\u0018hk:",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/schematics/en.DM00244518.pdf"
+      ]
+    },
+    {
+      "url": "Fc4G\u0013",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/schematics/en.DM00244518.pdf"
+      ]
+    },
+    {
+      "url": "I4(M",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/schematics/en.DM00244518.pdf"
+      ]
+    },
+    {
+      "url": "L8*",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf"
+      ]
+    },
+    {
+      "url": "Li\u0007",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf"
+      ]
+    },
+    {
+      "url": "LsUq3U\u001az\u00155H2A2\u0014AѸ19Ef\u0011kj:P\b-\"\\\b\u0018IsR{\u0015\u0011w3J\u0001r\u0007o=",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "N\u0002\u0006X[\u0004\u0006\u0004WV!]",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "Xsyhy7g2k$U4\"",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/file/Network&GNSS&File-API参考手册.pdf",
+        "modules/gnss/Network&GNSS&File-API参考手册.pdf",
+        "modules/network/Network&GNSS&File-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "bb&:\u0018",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/file/Network&GNSS&File-API参考手册.pdf",
+        "modules/gnss/Network&GNSS&File-API参考手册.pdf",
+        "modules/network/Network&GNSS&File-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "http://101.37.104.185:47729/api/v1/data",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/http/http.py"
+      ]
+    },
+    {
+      "url": "http://101.37.104.185:47729/api2/v1/data",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/http/http.py"
+      ]
+    },
+    {
+      "url": "http://112.31.84.164:8300/1024.txt",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/http/http.py"
+      ]
+    },
+    {
+      "url": "http://112.31.84.164:8300/upload.php",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/http/http.py"
+      ]
+    },
+    {
+      "url": "http://ns.adobe.com/pdf/1.3/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "docs/schematics/en.DM00244518.pdf",
+        "modules/audio/Audio-API参考手册.pdf",
+        "modules/ble/BLE-API参考手册.pdf",
+        "modules/ble_client/BLE_Client-API参考手册.pdf",
+        "modules/cloud/移远物联网SDK-API参考手册.pdf",
+        "modules/file/Network&GNSS&File-API参考手册.pdf",
+        "modules/ftp/FTP客户端API参考手册.pdf",
+        "modules/gnss/Network&GNSS&File-API参考手册.pdf",
+        "modules/http/HTTP客户端API参考手册.pdf",
+        "modules/lbs/LBS-API参考手册.pdf",
+        "modules/lcd/LCD-API参考手册.pdf",
+        "modules/mqtt/MQTT客户端API参考手册.pdf",
+        "modules/network/Network&GNSS&File-API参考手册.pdf",
+        "modules/peripherals/外设API参考手册.pdf",
+        "modules/sms/SMS-API参考手册.pdf",
+        "modules/socket/TCP&UDP客户端API参考手册.pdf",
+        "modules/thread/Thread-API参考手册.pdf",
+        "modules/voice/Voice Call-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "http://ns.adobe.com/xap/1.0/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "docs/schematics/en.DM00244518.pdf",
+        "modules/audio/Audio-API参考手册.pdf",
+        "modules/ble/BLE-API参考手册.pdf",
+        "modules/ble_client/BLE_Client-API参考手册.pdf",
+        "modules/cloud/移远物联网SDK-API参考手册.pdf",
+        "modules/file/Network&GNSS&File-API参考手册.pdf",
+        "modules/ftp/FTP客户端API参考手册.pdf",
+        "modules/gnss/Network&GNSS&File-API参考手册.pdf",
+        "modules/http/HTTP客户端API参考手册.pdf",
+        "modules/lbs/LBS-API参考手册.pdf",
+        "modules/lcd/LCD-API参考手册.pdf",
+        "modules/mqtt/MQTT客户端API参考手册.pdf",
+        "modules/network/Network&GNSS&File-API参考手册.pdf",
+        "modules/peripherals/外设API参考手册.pdf",
+        "modules/sms/SMS-API参考手册.pdf",
+        "modules/socket/TCP&UDP客户端API参考手册.pdf",
+        "modules/thread/Thread-API参考手册.pdf",
+        "modules/voice/Voice Call-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "http://ns.adobe.com/xap/1.0/mm/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "docs/schematics/en.DM00244518.pdf",
+        "modules/audio/Audio-API参考手册.pdf",
+        "modules/ble/BLE-API参考手册.pdf",
+        "modules/ble_client/BLE_Client-API参考手册.pdf",
+        "modules/cloud/移远物联网SDK-API参考手册.pdf",
+        "modules/file/Network&GNSS&File-API参考手册.pdf",
+        "modules/ftp/FTP客户端API参考手册.pdf",
+        "modules/gnss/Network&GNSS&File-API参考手册.pdf",
+        "modules/http/HTTP客户端API参考手册.pdf",
+        "modules/lbs/LBS-API参考手册.pdf",
+        "modules/lcd/LCD-API参考手册.pdf",
+        "modules/mqtt/MQTT客户端API参考手册.pdf",
+        "modules/network/Network&GNSS&File-API参考手册.pdf",
+        "modules/peripherals/外设API参考手册.pdf",
+        "modules/sms/SMS-API参考手册.pdf",
+        "modules/socket/TCP&UDP客户端API参考手册.pdf",
+        "modules/thread/Thread-API参考手册.pdf",
+        "modules/voice/Voice Call-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "http://purl.org/dc/elements/1.1/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "docs/schematics/en.DM00244518.pdf",
+        "modules/audio/Audio-API参考手册.pdf",
+        "modules/ble/BLE-API参考手册.pdf",
+        "modules/ble_client/BLE_Client-API参考手册.pdf",
+        "modules/cloud/移远物联网SDK-API参考手册.pdf",
+        "modules/file/Network&GNSS&File-API参考手册.pdf",
+        "modules/ftp/FTP客户端API参考手册.pdf",
+        "modules/gnss/Network&GNSS&File-API参考手册.pdf",
+        "modules/http/HTTP客户端API参考手册.pdf",
+        "modules/lbs/LBS-API参考手册.pdf",
+        "modules/lcd/LCD-API参考手册.pdf",
+        "modules/mqtt/MQTT客户端API参考手册.pdf",
+        "modules/network/Network&GNSS&File-API参考手册.pdf",
+        "modules/peripherals/外设API参考手册.pdf",
+        "modules/sms/SMS-API参考手册.pdf",
+        "modules/socket/TCP&UDP客户端API参考手册.pdf",
+        "modules/thread/Thread-API参考手册.pdf",
+        "modules/voice/Voice Call-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "http://www.apache.org/licenses/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "LICENSE"
+      ]
+    },
+    {
+      "url": "http://www.apache.org/licenses/LICENSE-2.0",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "LICENSE"
+      ]
+    },
+    {
+      "url": "http://www.quectel.com/cn/support/sales.htm",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "modules/audio/Audio-API参考手册.pdf",
+        "modules/ble/BLE-API参考手册.pdf",
+        "modules/ble_client/BLE_Client-API参考手册.pdf",
+        "modules/cloud/移远物联网SDK-API参考手册.pdf",
+        "modules/file/Network&GNSS&File-API参考手册.pdf",
+        "modules/ftp/FTP客户端API参考手册.pdf",
+        "modules/gnss/Network&GNSS&File-API参考手册.pdf",
+        "modules/http/HTTP客户端API参考手册.pdf",
+        "modules/lbs/LBS-API参考手册.pdf",
+        "modules/lcd/LCD-API参考手册.pdf",
+        "modules/mqtt/MQTT客户端API参考手册.pdf",
+        "modules/network/Network&GNSS&File-API参考手册.pdf",
+        "modules/peripherals/外设API参考手册.pdf",
+        "modules/sms/SMS-API参考手册.pdf",
+        "modules/socket/TCP&UDP客户端API参考手册.pdf",
+        "modules/thread/Thread-API参考手册.pdf",
+        "modules/voice/Voice Call-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "http://www.quectel.com/cn/support/technical.htm",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "modules/audio/Audio-API参考手册.pdf",
+        "modules/ble/BLE-API参考手册.pdf",
+        "modules/ble_client/BLE_Client-API参考手册.pdf",
+        "modules/cloud/移远物联网SDK-API参考手册.pdf",
+        "modules/file/Network&GNSS&File-API参考手册.pdf",
+        "modules/ftp/FTP客户端API参考手册.pdf",
+        "modules/gnss/Network&GNSS&File-API参考手册.pdf",
+        "modules/http/HTTP客户端API参考手册.pdf",
+        "modules/lbs/LBS-API参考手册.pdf",
+        "modules/lcd/LCD-API参考手册.pdf",
+        "modules/mqtt/MQTT客户端API参考手册.pdf",
+        "modules/network/Network&GNSS&File-API参考手册.pdf",
+        "modules/peripherals/外设API参考手册.pdf",
+        "modules/sms/SMS-API参考手册.pdf",
+        "modules/socket/TCP&UDP客户端API参考手册.pdf",
+        "modules/thread/Thread-API参考手册.pdf",
+        "modules/voice/Voice Call-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "http://www.st.com",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/schematics/en.DM00244518.pdf"
+      ]
+    },
+    {
+      "url": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_硬件指导_V1.0_Preliminary_20260321.pdf",
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+        "docs/schematics/en.DM00244518.pdf",
+        "modules/audio/Audio-API参考手册.pdf",
+        "modules/ble/BLE-API参考手册.pdf",
+        "modules/ble_client/BLE_Client-API参考手册.pdf",
+        "modules/cloud/移远物联网SDK-API参考手册.pdf",
+        "modules/file/Network&GNSS&File-API参考手册.pdf",
+        "modules/ftp/FTP客户端API参考手册.pdf",
+        "modules/gnss/Network&GNSS&File-API参考手册.pdf",
+        "modules/http/HTTP客户端API参考手册.pdf",
+        "modules/lbs/LBS-API参考手册.pdf",
+        "modules/lcd/LCD-API参考手册.pdf",
+        "modules/mqtt/MQTT客户端API参考手册.pdf",
+        "modules/network/Network&GNSS&File-API参考手册.pdf",
+        "modules/peripherals/外设API参考手册.pdf",
+        "modules/sms/SMS-API参考手册.pdf",
+        "modules/socket/TCP&UDP客户端API参考手册.pdf",
+        "modules/thread/Thread-API参考手册.pdf",
+        "modules/voice/Voice Call-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "https://112.31.84.164:8301/1024.txt",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/http/http_simplex.py"
+      ]
+    },
+    {
+      "url": "https://112.31.84.164:8301/upload.php",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/http/http_simplex.py"
+      ]
+    },
+    {
+      "url": "https://112.31.84.164:8303/1024.txt",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/http/http_duplex.py"
+      ]
+    },
+    {
+      "url": "https://112.31.84.164:8303/upload.php",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/http/http_duplex.py"
+      ]
+    },
+    {
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/assignees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/branches",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/collaborators",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/compare/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/contents/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/contributors",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/deployments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/downloads",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/forks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/git/blobs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/git/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/git/refs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/git/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/git/trees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/hooks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/issues",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/issues/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/issues/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/keys",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/labels",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/languages",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/merges",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/milestones",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/notifications",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/pulls",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/releases",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/stargazers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/statuses/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/subscribers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/subscription",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Darisk567/uniknect-micropython/teams",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/assignees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/branches",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/collaborators",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/compare/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/contents/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/contributors",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/deployments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/downloads",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/forks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/git/blobs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/git/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/git/refs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/git/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/git/trees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/hooks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/issues",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/issues/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/issues/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/keys",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/labels",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/languages",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/merges",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/milestones",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/notifications",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/pulls",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/releases",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/stargazers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/statuses/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/subscribers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/subscription",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/Nliver/uniknect-micropython/teams",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/assignees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/branches",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/collaborators",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/compare/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/contents/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/contributors",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/deployments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/downloads",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/forks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/git/blobs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/git/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/git/refs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/git/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/git/trees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/hooks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/issues",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/issues/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/issues/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/keys",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/labels",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/languages",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/merges",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/milestones",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/notifications",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/pulls",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/releases",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/stargazers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/statuses/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/subscribers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/subscription",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/gidcpl193/uniknect-micropython/teams",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/assignees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/branches",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/collaborators",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/compare/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/contents/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/contributors",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/deployments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/downloads",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/forks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/git/blobs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/git/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/git/refs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/git/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/git/trees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/hooks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/issues",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/issues/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/issues/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/keys",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/labels",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/languages",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/merges",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/milestones",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/notifications",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/pulls",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/releases",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/stargazers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/statuses/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/subscribers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/subscription",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/hantchen/uniknect-micropython/teams",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/assignees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/branches",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/collaborators",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/compare/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/contents/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/contributors",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/deployments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/downloads",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/forks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/git/blobs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/git/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/git/refs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/git/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/git/trees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/hooks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/issues",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/issues/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/issues/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/keys",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/labels",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/languages",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/merges",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/milestones",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/notifications",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/pulls",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/releases",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/stargazers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/statuses/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/subscribers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/subscription",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/prorridge/uniknect-micropython/teams",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/assignees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/branches",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/collaborators",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/1597907b90a312882a89d3330300b3f94626c609",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/25cacd9e81d409bc677f3d74325ccb53acf88ffe",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/716bfe4497e54b7fd25605be6a59012f1ce7c2ef",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/8f8a66f20c29fc6b376bcefd91486bd30d8a9a3d",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "branches.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/a7a278bdd7cb26f7b546a5b76dd2a77ff2ca0f9a",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/df198f55f3f7b9fce13070cef133681d14fdaf25",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/e06799a693eb93c65c43f2f26960711707537409",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/commits/fcb939ccab6a0fd3c730ecf19f295607c31c6ec9",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/compare/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/contents/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/contributors",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/deployments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/downloads",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/forks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/git/blobs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/git/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/git/refs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/git/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/git/trees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/hooks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/issues",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/issues/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/issues/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/keys",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels/bug",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "labels.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels/documentation",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "labels.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels/duplicate",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "labels.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels/enhancement",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "labels.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels/good%20first%20issue",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "labels.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels/help%20wanted",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "labels.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels/invalid",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "labels.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels/question",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "labels.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/labels/wontfix",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "labels.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/languages",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/merges",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/milestones",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/notifications",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/pulls",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/282422645",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/282422645/assets",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/300101910",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/300101910/assets",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/304605638",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/304605638/assets",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/330681979",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/330681979/assets",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/333467566",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/333467566/assets",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/342656083",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/342656083/assets",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/357133056",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/357133056/assets",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/349871837",
+      "classification": "github-release-asset-api",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/379608323",
+      "classification": "github-release-asset-api",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/386935052",
+      "classification": "github-release-asset-api",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/431815648",
+      "classification": "github-release-asset-api",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/436848882",
+      "classification": "github-release-asset-api",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/454172529",
+      "classification": "github-release-asset-api",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/484298239",
+      "classification": "github-release-asset-api",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/stargazers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/statuses/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/subscribers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/subscription",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/tarball/refs/tags/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/teams",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/zipball/refs/tags/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "tags.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/assignees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/branches",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/collaborators",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/compare/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/contents/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/contributors",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/deployments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/downloads",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/forks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/git/blobs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/git/commits",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/git/refs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/git/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/git/trees",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/hooks",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/issues",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/issues/comments",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/issues/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/keys",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/labels",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/languages",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/merges",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/milestones",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/notifications",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/pulls",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/releases",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/stargazers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/statuses/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/subscribers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/subscription",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/tags",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/repos/wk123321wc/uniknect-micropython/teams",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Darisk567/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/Nliver/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/gidcpl193/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/hantchen/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/lixiaoquan04/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/prorridge/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/quectel-develop/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc/events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc/followers",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc/following",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc/gists",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc/orgs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc/received_events",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc/repos",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc/starred",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://api.github.com/users/wk123321wc/subscriptions",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/130281413?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/219671276?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/229312518?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/24645606?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/254464647?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/34496563?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/357427143?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://avatars.githubusercontent.com/u/363464431?v=4",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://cnquectel-my.sharepoint.com/:u:/g/personal/ae-fae_quectel_com/IQCJEL-_Y5SCS59zZwwI9-KqAWuvb2tIj-zqblohxjveh4Y",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "https://connectlab.phicotek.com/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf"
+      ]
+    },
+    {
+      "url": "https://developer.quectel.com/wp-content/uploads/2024/09/Quectel_Windows_USB_DriverU_V1.0.19.zip",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "https://git-lfs.github.com/spec/v1",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "tools/Thonny-4.1.7.zip"
+      ]
+    },
+    {
+      "url": "https://github.com/Darisk567",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Darisk567/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Darisk567/uniknect-micropython.git",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Nliver",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Nliver/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Nliver/uniknect-micropython.git",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/Xihuan520/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        ".tmp-tool-results/bash-live-2964585485.txt"
+      ]
+    },
+    {
+      "url": "https://github.com/gidcpl193",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/gidcpl193/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/gidcpl193/uniknect-micropython.git",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/hantchen",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/hantchen/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/hantchen/uniknect-micropython.git",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/lixiaoquan04",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/prorridge",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/prorridge/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/prorridge/uniknect-micropython.git",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "contributors.json",
+        "releases.json",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/micropython/releases",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/micropython/releases/latest",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "README.md",
+        "release/README.md"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/micropython/tree/master/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/micropython/tree/master/docs",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        ".tmp-tool-results/bash-live-2964585485.txt",
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython.git",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "repository.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython.wiki.git/",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "wiki-clone.log"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130/UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130.zip",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323.elf",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402.elf",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528.elf",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603.elf",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622.elf",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/download/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721.elf",
+      "classification": "github-attachment",
+      "downloadable": true,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/tag/UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/tag/UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/tag/UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/tag/UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/tag/UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/tag/UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/quectel-develop/uniknect-micropython/releases/tag/UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://github.com/wk123321wc",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/wk123321wc/uniknect-micropython",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://github.com/wk123321wc/uniknect-micropython.git",
+      "classification": "github-reference",
+      "downloadable": false,
+      "sources": [
+        "forks.json"
+      ]
+    },
+    {
+      "url": "https://iot-cloud-docs.quectelcn.com/document/page-0503",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/cloud/GEN-1 Pro快速接入艾络迅云平台文档.pdf"
+      ]
+    },
+    {
+      "url": "https://lcd.red/",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/lcd/LCD-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "https://uploads.github.com/repos/quectel-develop/uniknect-micropython/releases/282422645/assets",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://uploads.github.com/repos/quectel-develop/uniknect-micropython/releases/300101910/assets",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://uploads.github.com/repos/quectel-develop/uniknect-micropython/releases/304605638/assets",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://uploads.github.com/repos/quectel-develop/uniknect-micropython/releases/330681979/assets",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://uploads.github.com/repos/quectel-develop/uniknect-micropython/releases/333467566/assets",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://uploads.github.com/repos/quectel-develop/uniknect-micropython/releases/342656083/assets",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://uploads.github.com/repos/quectel-develop/uniknect-micropython/releases/357133056/assets",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "releases.json"
+      ]
+    },
+    {
+      "url": "https://uri.amap.com/marker?position=",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/sms/sms.py"
+      ]
+    },
+    {
+      "url": "https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "https://www.st.com.cn/zh/development-tools/stm32cubeprog.html",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "https://www.st.com.cn/zh/development-tools/stsw-link009.html",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf"
+      ]
+    },
+    {
+      "url": "ksߒŻ<\u0002h\u0017Zޔ",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/Quectel_UniKnect_Gen1_Pro_测试指导_V1.1_Preliminary_20260402.pdf"
+      ]
+    },
+    {
+      "url": "nջ\u001b\u000f[\u0000&=0",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "docs/schematics/QADP-EC200UCNAA-Arduino V1.1 top Silkscreen.pdf"
+      ]
+    },
+    {
+      "url": "q<KWm\u0010݉\u000e\u0003Jz0\u0006O\u0004a\u0001s\"Bզ",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/voice/Voice Call-API参考手册.pdf"
+      ]
+    },
+    {
+      "url": "}",
+      "classification": "external-url",
+      "downloadable": false,
+      "sources": [
+        "modules/ble/BLE-API参考手册.pdf"
+      ]
+    }
+  ]
+}

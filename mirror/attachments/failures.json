@@ -1,0 +1,119 @@
+[
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/282422645/assets",
+    "status": 415,
+    "error": "HTTP 415: Unsupported Media Type",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/300101910/assets",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/304605638/assets",
+    "status": 415,
+    "error": "HTTP 415: Unsupported Media Type",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/330681979/assets",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/333467566/assets",
+    "status": 415,
+    "error": "HTTP 415: Unsupported Media Type",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/342656083/assets",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/357133056/assets",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/349871837",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/379608323",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/386935052",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/436848882",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/454172529",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  },
+  {
+    "url": "https://api.github.com/repos/quectel-develop/uniknect-micropython/releases/assets/484298239",
+    "status": 403,
+    "error": "HTTP 403: Forbidden",
+    "sources": [
+      "releases.json"
+    ],
+    "attempts": 1
+  }
+]
