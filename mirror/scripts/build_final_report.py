@@ -70,6 +70,15 @@ def main() -> int:
             f"| external | `{Path(f.get('filename','')).name}` | download | "
             f"{str(f.get('error',''))[:240].replace('|','/').replace(chr(10),' ')} |"
         )
+    attachment_failures = attach.get("failures") or []
+    api_asset_failures = [
+        x for x in attachment_failures
+        if "/releases/assets/" in x.get("url", "") or x.get("url", "").endswith("/assets")
+    ]
+    release_assets_ok = (
+        sync.get("assets", {}).get("source") == sync.get("assets", {}).get("downloaded") == 7
+        and sync.get("assets", {}).get("uploaded") == 7
+    )
 
     vg = verify.get("git", {}) if verify else {}
     cs = verify.get("checksums", {}) if verify else {}
@@ -115,7 +124,22 @@ def main() -> int:
         "  - `mirror/attachments/manifest.json`",
         "  - `mirror/attachments/failures.json`",
         "  - `mirror/external-downloads/manifest.json`",
-        "  - `mirror/lfs-objects/lfs-verification.json`", "",
+        "  - `mirror/lfs-objects/lfs-verification.json`",
+    ]
+    if api_asset_failures and release_assets_ok:
+        lines += [
+            f"- 附件清单中有 {len(api_asset_failures)} 条 GitHub API 资产 URL 被无令牌下载器拒绝"
+            "（403/415）；这些不是缺失的固件文件。7 个上游 Release 资产已由认证接口"
+            "逐一下载、校验大小并同步到目标 Release，明细见 `upstream-release-sync.json`。",
+        ]
+    if ext_failures:
+        lines += [
+            f"- 第三方直链中有 {len(ext_failures)} 个文件受源站反爬/地区策略拦截，"
+            "未把错误页冒充为附件；错误 URL、状态码和官方下载页保留在"
+            " `external-downloads/failures.json`。",
+        ]
+    lines += [""]
+    lines += [
         "## 3. 上游 Release 同步", "",
         f"- 源 Release：{len(sync.get('releases', []))} 个；"
         f"源资产：{sync.get('assets', {}).get('source', 0)} 个。",

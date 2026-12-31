@@ -1,150 +1,142 @@
 {
-  "generated_at": "2026-12-31T19:54:36.126552+00:00",
+  "generated_at": "2026-12-31T20:01:18.043056+00:00",
   "upstream": "quectel-develop/uniknect-micropython",
   "target": "Xihuan520/uniknect-micropython",
   "releases": [
     {
       "tag": "UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
-      "action": "created",
+      "action": "exists",
       "id": 505778498,
-      "target_assets": 0,
+      "target_assets": 1,
       "assets": [
         {
           "name": "UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130.zip",
-          "ok": false,
-          "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
+          "original_name": "UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130.zip",
+          "ok": true,
+          "action": "uploaded",
+          "sha256": "d0c27e31365ee4d6a4285ebd85ad420bf2995fb3f018d2023ff7582f1bd9fa66",
+          "bytes": 2557897,
+          "source_asset_id": 349871837,
+          "download_count": 60
         }
       ]
     },
     {
       "tag": "UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
-      "action": "created",
+      "action": "exists",
       "id": 505779004,
-      "target_assets": 0,
+      "target_assets": 1,
       "assets": [
         {
           "name": "UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323.elf",
-          "ok": false,
-          "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
+          "original_name": "UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323.elf",
+          "ok": true,
+          "action": "uploaded",
+          "sha256": "de00cdcb7ddabcffdf2f893c30d25e32171f44722c2cb73fae2f45693906b504",
+          "bytes": 7003448,
+          "source_asset_id": 379608323,
+          "download_count": 26
         }
       ]
     },
     {
       "tag": "UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
-      "action": "created",
+      "action": "exists",
       "id": 505779435,
-      "target_assets": 0,
+      "target_assets": 1,
       "assets": [
         {
           "name": "UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402.elf",
-          "ok": false,
-          "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
+          "original_name": "UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402.elf",
+          "ok": true,
+          "action": "uploaded",
+          "sha256": "15c0374c4ff926f343426185bb3d62fef314b4911734fec9c79b846119fd2282",
+          "bytes": 7237128,
+          "source_asset_id": 386935052,
+          "download_count": 162
         }
       ]
     },
     {
       "tag": "UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
-      "action": "created",
+      "action": "exists",
       "id": 505779925,
-      "target_assets": 0,
+      "target_assets": 1,
       "assets": [
         {
           "name": "UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528.elf",
-          "ok": false,
-          "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
+          "original_name": "UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528.elf",
+          "ok": true,
+          "action": "uploaded",
+          "sha256": "3564079b6f0b8606d34b60ef007a92c9e0116345950674fe9ab185becc8d030b",
+          "bytes": 7350776,
+          "source_asset_id": 431815648,
+          "download_count": 28
         }
       ]
     },
     {
       "tag": "UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
-      "action": "created",
+      "action": "exists",
       "id": 505780414,
-      "target_assets": 0,
+      "target_assets": 1,
       "assets": [
         {
           "name": "UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603.elf",
-          "ok": false,
-          "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
+          "original_name": "UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603.elf",
+          "ok": true,
+          "action": "uploaded",
+          "sha256": "8ab165013f8d1d66680d8dce7a0ce9281de7a984042c139af3d29c5e90b204bf",
+          "bytes": 7385932,
+          "source_asset_id": 436848882,
+          "download_count": 83
         }
       ]
     },
     {
       "tag": "UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
-      "action": "created",
+      "action": "exists",
       "id": 505780890,
-      "target_assets": 0,
+      "target_assets": 1,
       "assets": [
         {
           "name": "UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622.elf",
-          "ok": false,
-          "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
+          "original_name": "UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622.elf",
+          "ok": true,
+          "action": "uploaded",
+          "sha256": "2346aad1b274dcb982a9de4ac69e498a4bbfd2ca7bb52944e88584e547405054",
+          "bytes": 7548356,
+          "source_asset_id": 454172529,
+          "download_count": 117
         }
       ]
     },
     {
       "tag": "UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
-      "action": "created",
+      "action": "exists",
       "id": 505781284,
-      "target_assets": 0,
+      "target_assets": 1,
       "assets": [
         {
           "name": "UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721.elf",
-          "ok": false,
-          "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
+          "original_name": "UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721.elf",
+          "ok": true,
+          "action": "uploaded",
+          "sha256": "be9baac5e4a263290f131b959f8af4d16cd0f6b3656fb36236214d936a217dfc",
+          "bytes": 7544956,
+          "source_asset_id": 484298239,
+          "download_count": 256
         }
       ]
     }
   ],
   "assets": {
     "source": 7,
-    "downloaded": 0,
-    "uploaded": 0,
+    "downloaded": 7,
+    "uploaded": 7,
     "skipped_same_size": 0,
     "preserved_conflicts": 0,
-    "failed": 7
+    "failed": 0
   },
-  "failures": [
-    {
-      "tag": "UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130",
-      "asset": "UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130.zip",
-      "stage": "download",
-      "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
-    },
-    {
-      "tag": "UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323",
-      "asset": "UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323.elf",
-      "stage": "download",
-      "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
-    },
-    {
-      "tag": "UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402",
-      "asset": "UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402.elf",
-      "stage": "download",
-      "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
-    },
-    {
-      "tag": "UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528",
-      "asset": "UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528.elf",
-      "stage": "download",
-      "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
-    },
-    {
-      "tag": "UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603",
-      "asset": "UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603.elf",
-      "stage": "download",
-      "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
-    },
-    {
-      "tag": "UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622",
-      "asset": "UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622.elf",
-      "stage": "download",
-      "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
-    },
-    {
-      "tag": "UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721",
-      "asset": "UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721.elf",
-      "stage": "download",
-      "error": "unknown flag: --output\n\nUsage:  gh api <endpoint> [flags]\n\nFlags:\n      --cache duration        Cache the response, e.g. \"3600s\", \"60m\", \"1h\"\n  -F, --field key=value       Add a typed parameter in key=value format\n  -H, --header key:value      Add a HTTP request header in key:value format\n      --hostname string       The GitHub hostname for the request (default \"github.com\")\n  -i, --include               Include HTTP response headers in the output\n      --input file            The file to use as body for the HTTP request (use \"-\" to read from standard input)\n  -q, --jq string             Query to select values from the response using jq syntax\n  -X, --method string         The HTTP method for the request (default \"GET\")\n      --paginate              Make additional HTTP requests to fetch all pages of results\n  -p, --preview strings       Opt into GitHub API previews\n  -f, --raw-field key=value   Add a string parameter in key=value format\n      --silent                Do not print the "
-    }
-  ]
+  "failures": []
 }

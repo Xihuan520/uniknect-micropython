@@ -167,7 +167,17 @@ run_optional release-sync python3 "$SCRIPT_DIR/sync_upstream_releases.py" \
   --root "$ROOT" --upstream "$UP" --target "$TGT"
 
 stage "source file manifest and Git refs"
-( cd "$WORK" && find . -path ./.git -prune -o -type f -print0 | sort -z | xargs -0 sha256sum ) \
+SOURCE_STAGE="${ROOT}/source-stage-${RUN_ID}"
+mkdir -p "$SOURCE_STAGE"
+tar -C "$WORK" --exclude='./.git' -cf - . | tar -C "$SOURCE_STAGE" -xf -
+# Materialized LFS objects are copied over their pointer files in the staging tree.
+if command -v rsync >/dev/null 2>&1; then
+  rsync -a --exclude='*.json' "$META/lfs-objects/" "$SOURCE_STAGE/" 2>/dev/null || true
+else
+  ( cd "$META/lfs-objects" && find . -type f ! -name '*.json' -print0 | \
+      while IFS= read -r -d '' f; do mkdir -p "$SOURCE_STAGE/$(dirname "$f")"; cp -f "$f" "$SOURCE_STAGE/$f"; done )
+fi
+( cd "$SOURCE_STAGE" && find . -path ./.git -prune -o -type f -print0 | sort -z | xargs -0 sha256sum ) \
   > "$META/source-tree-sha256.txt"
 git --git-dir="$BARE" for-each-ref --format='%(objectname)%09%(refname)' | sort > "$META/local-refs.txt"
 git ls-remote "$TGT_URL" 2>/dev/null | sort > "$META/remote-refs-before-metadata.txt"
@@ -182,7 +192,7 @@ META_TGZ="${ARCHIVE}/${UP_REPO}-mirror-metadata-${RUN_ID}.tar.gz"
 mapfile -t PULL_REFS < <(git --git-dir="$BARE" for-each-ref --format='%(refname)' refs/pull 2>/dev/null)
 git --git-dir="$BARE" bundle create "$BUNDLE" --branches --tags "${PULL_REFS[@]}" 2>&1 | tail -2 \
   || mark_fail bundle
-tar -C "$WORK" --exclude='./.git' -czf "$SOURCE_TGZ" . || mark_fail source-tar
+tar -C "$SOURCE_STAGE" --exclude='./.git' -czf "$SOURCE_TGZ" . || mark_fail source-tar
 
 python3 "$SCRIPT_DIR/mirror_archive.py" report \
   --dir "$ROOT" --run-id "$RUN_ID" --up "$UP" --target "$TGT" --repo "$UP_REPO" \
@@ -256,6 +266,10 @@ if git -C "$WORK" merge --ff-only mirror/archive 2>&1 | tail -2; then :; else
   git -C "$WORK" merge --no-edit mirror/archive 2>&1 | tail -3 || mark_warn default-merge-commit
 fi
 git -C "$WORK" push target "$DEFAULT_BRANCH" 2>&1 | tail -3 || mark_warn default-push
+# The metadata branch is a fast-forward descendant of the default branch.
+# Push by refspec even if a dirty LFS worktree prevented a local checkout.
+git -C "$WORK" push target "$DEFAULT_BRANCH:refs/heads/mirror/archive" 2>&1 | tail -3 || mark_warn mirror-push-final
+git --git-dir="$BARE" fetch target '+refs/heads/*:refs/remotes/target/*' 2>&1 | tail -2 || true
 git ls-remote "$TGT_URL" 2>/dev/null | sort > "$META/remote-refs.txt"
 
 stage "final report and verification metadata"
@@ -282,7 +296,7 @@ gh release upload "$TAG" \
   --repo "$TGT" --clobber 2>&1 | tail -3 || mark_warn final-upload
 gh api "repos/${TGT}/releases/tags/${TAG}" > "$META/archive-release.json" 2>/dev/null || true
 
-DL="${VERIFY_ROOT}/download-${RUN_ID}"
+DL="${VERIFY_ROOT}/download-${RUN_ID}-$(date +%s)"
 mkdir -p "$DL"
 gh release download "$TAG" --repo "$TGT" --dir "$DL" 2>&1 | tail -2 || mark_warn release-download
 while IFS=$'\t' read -r aid aname; do
@@ -324,6 +338,7 @@ if ! git -C "$WORK" diff --cached --quiet; then
   git -C "$WORK" checkout "$DEFAULT_BRANCH" 2>&1 | tail -1 || true
   git -C "$WORK" merge --no-edit mirror/archive 2>&1 | tail -2 || mark_warn final-default-merge
   git -C "$WORK" push target "$DEFAULT_BRANCH" 2>&1 | tail -2 || mark_warn final-default-push
+  git -C "$WORK" push target "$DEFAULT_BRANCH:refs/heads/mirror/archive" 2>&1 | tail -2 || mark_warn final-mirror-push-direct
 fi
 git ls-remote "$TGT_URL" 2>/dev/null | sort > "$META/remote-refs.txt"
 gh api -X PATCH "repos/${TGT}/releases/$(python3 -c 'import json;print(json.load(open("'$META'/archive-release.json")).get("id",""))' 2>/dev/null)" \

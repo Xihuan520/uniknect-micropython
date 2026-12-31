@@ -115,7 +115,8 @@ def main() -> int:
                 if expected_oid and digest != expected_oid:
                     raise IOError(f"sha256 mismatch: {digest} != {expected_oid}")
                 tmp.replace(stored)
-                shutil.copy2(stored, target)
+                # Keep the Git worktree clean: the materialized object is stored
+                # under metadata/lfs-objects and copied into a source staging tree.
                 rec.update(ok=True, bytes=stored.stat().st_size, sha256=digest,
                            status="downloaded")
                 break

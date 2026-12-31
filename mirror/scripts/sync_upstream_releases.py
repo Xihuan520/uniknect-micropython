@@ -72,13 +72,15 @@ def download_asset(asset: dict[str, Any], dest: Path) -> dict[str, Any]:
         try:
             if part.exists():
                 part.unlink()
+            # gh 2.4 does not support `api --output`; binary stdout is safe for assets.
             p = subprocess.run(
-                ["gh", "api", "-H", "Accept: application/octet-stream", url, "--output", str(part)],
-                text=True, capture_output=True,
+                ["gh", "api", "-H", "Accept: application/octet-stream", url],
+                capture_output=True,
             )
             if p.returncode != 0:
-                last = (p.stdout + p.stderr).strip()
+                last = (p.stdout + p.stderr).decode("utf-8", errors="replace").strip()
                 raise RuntimeError(last)
+            part.write_bytes(p.stdout)
             if expected_size and part.stat().st_size != expected_size:
                 raise IOError(f"size mismatch: got {part.stat().st_size}, expected {expected_size}")
             part.replace(dest)

@@ -5,7 +5,7 @@
 - 分支/标签：1/7
 - Release/资产：7/7（上游 Release 已同步）
 - 附件：GitHub 8 成功，第三方 1 成功；LFS：已校验。
-- 最终校验：见 VERIFY.json 与 MIRROR-FINAL.md。
+- 最终校验：通过。
 
 ## 归档内容
 

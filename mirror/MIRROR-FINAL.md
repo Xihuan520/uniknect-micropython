@@ -1,11 +1,11 @@
 # quectel-develop/uniknect-micropython 完整镜像报告（20270101-034947）
 
-- 生成时间：2027-01-01 03:59:07 +0800
+- 生成时间：2027-01-01 04:05:47 +0800
 - 上游仓库：https://github.com/quectel-develop/uniknect-micropython
 - 目标仓库：https://github.com/Xihuan520/uniknect-micropython
 - 默认分支：`master`；上游提交：`8f8a66f20c29fc6b376bcefd91486bd30d8a9a3d`
 - 归档 Release：https://github.com/Xihuan520/uniknect-micropython/releases/tag/archive-20270101-034947
-- 总体状态：**complete-with-warnings**；校验通过：**否/待最终校验**
+- 总体状态：**complete-with-warnings**；校验通过：**是**
 
 ## 1. Git、Issue 与协作数据
 
@@ -37,42 +37,36 @@
   - `mirror/attachments/failures.json`
   - `mirror/external-downloads/manifest.json`
   - `mirror/lfs-objects/lfs-verification.json`
+- 第三方直链中有 1 个文件受源站反爬/地区策略拦截，未把错误页冒充为附件；错误 URL、状态码和官方下载页保留在 `external-downloads/failures.json`。
 
 ## 3. 上游 Release 同步
 
 - 源 Release：7 个；源资产：7 个。
-- 新上传：0；相同大小跳过：0；冲突保留旧资产并另存：0；失败：7。
+- 新上传：7；相同大小跳过：0；冲突保留旧资产并另存：0；失败：0。
 
 | Tag | 操作 | 目标资产数 |
 | --- | --- | ---: |
-| `UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130` | created | 0 |
-| `UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323` | created | 0 |
-| `UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402` | created | 0 |
-| `UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528` | created | 0 |
-| `UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603` | created | 0 |
-| `UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622` | created | 0 |
-| `UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721` | created | 0 |
+| `UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130` | exists | 1 |
+| `UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323` | exists | 1 |
+| `UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402` | exists | 1 |
+| `UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528` | exists | 1 |
+| `UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603` | exists | 1 |
+| `UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622` | exists | 1 |
+| `UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721` | exists | 1 |
 
 目标端旧 Release 和旧附件均未删除。若同名资产大小不同，会保留原文件，并把新文件命名为 `<原名>.sha256-<前10位>`。
 
 ## 4. 完整性校验
 
-- Git 引用：本地 8 / 远端 10；不一致 1，仅本地 0，仅远端 0。
+- Git 引用：本地 8 / 远端 10；不一致 0，仅本地 0，仅远端 0。
 - Release 归档校验和：4 通过，0 失败，0 缺失。
-- 归档 Release 资产：本地 8 / 远端 5；大小不一致 0，缺失 3。
+- 归档 Release 资产：本地 18 / 远端 18；大小不一致 0，缺失 0。
 - Git bundle：通过。
 
 ## 5. 下载/同步失败明细
 
 | 位置 | 文件 | 阶段 | 错误 |
 | --- | --- | --- | --- |
-| `UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130` | `UniKnect_MicroPython_F413ZH_v1.0.0_Beta20260130.zip` | download | unknown flag: --output  Usage:  gh api <endpoint> [flags]  Flags:       --cache duration        Cache the response, e.g. "3600s", "60m", "1h"   -F, --field key=value       Add a typed parameter in key=value format   -H, --header key:value   |
-| `UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323` | `UniKnect_MicroPython_F413ZH_v1.1.0_Beta20260323.elf` | download | unknown flag: --output  Usage:  gh api <endpoint> [flags]  Flags:       --cache duration        Cache the response, e.g. "3600s", "60m", "1h"   -F, --field key=value       Add a typed parameter in key=value format   -H, --header key:value   |
-| `UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402` | `UniKnect_MicroPython_F413ZH_v1.2.0_Beta20260402.elf` | download | unknown flag: --output  Usage:  gh api <endpoint> [flags]  Flags:       --cache duration        Cache the response, e.g. "3600s", "60m", "1h"   -F, --field key=value       Add a typed parameter in key=value format   -H, --header key:value   |
-| `UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528` | `UniKnect_MicroPython_F413ZH_v1.3.0_Beta20260528.elf` | download | unknown flag: --output  Usage:  gh api <endpoint> [flags]  Flags:       --cache duration        Cache the response, e.g. "3600s", "60m", "1h"   -F, --field key=value       Add a typed parameter in key=value format   -H, --header key:value   |
-| `UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603` | `UniKnect_MicroPython_F413ZH_v1.4.0_Beta20260603.elf` | download | unknown flag: --output  Usage:  gh api <endpoint> [flags]  Flags:       --cache duration        Cache the response, e.g. "3600s", "60m", "1h"   -F, --field key=value       Add a typed parameter in key=value format   -H, --header key:value   |
-| `UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622` | `UniKnect_MicroPython_F413ZH_v1.5.0_Beta20260622.elf` | download | unknown flag: --output  Usage:  gh api <endpoint> [flags]  Flags:       --cache duration        Cache the response, e.g. "3600s", "60m", "1h"   -F, --field key=value       Add a typed parameter in key=value format   -H, --header key:value   |
-| `UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721` | `UniKnect_MicroPython_F413ZH_v1.6.0_Beta20260721.elf` | download | unknown flag: --output  Usage:  gh api <endpoint> [flags]  Flags:       --cache duration        Cache the response, e.g. "3600s", "60m", "1h"   -F, --field key=value       Add a typed parameter in key=value format   -H, --header key:value   |
 | external | `cp210x_universal_windows_driver.zip` | download | HTTP 403: Forbidden |
 
 ## 7. 复跑与恢复
