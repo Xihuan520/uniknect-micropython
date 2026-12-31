@@ -1,0 +1,16 @@
+{
+  "repo": "uniknect-micropython",
+  "target": "Xihuan520/uniknect-micropython",
+  "run_id": "20270101-034947",
+  "status": "complete-with-one-external-blocked-driver",
+  "verify_ok": true,
+  "release_url": "https://github.com/Xihuan520/uniknect-micropython/releases/tag/archive-20270101-034947",
+  "upstream_sha": "8f8a66f20c29fc6b376bcefd91486bd30d8a9a3d",
+  "target_master_before_status_commit": "0f5d6914ce648fec1fa1221eadd679644e3f53b6",
+  "known_unavailable": {
+    "external_driver": "CP210x Universal Windows Driver official URL blocked by Akamai from cloud and Windows desktop attempts; no unverified replacement used.",
+    "github_api_asset_urls": 13,
+    "github_api_asset_note": "These are release asset endpoint metadata URLs, not missing firmware files; all 7 release assets downloaded and synced."
+  },
+  "generated_at": "2026-12-31T20:51:24.967328+00:00"
+}

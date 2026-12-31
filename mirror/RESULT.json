@@ -1,0 +1,81 @@
+{
+  "upstream": "quectel-develop/uniknect-micropython",
+  "target": "Xihuan520/uniknect-micropython",
+  "run_id": "20270101-034947",
+  "default_branch": "master",
+  "mirror_sha": "8f8a66f20c29fc6b376bcefd91486bd30d8a9a3d",
+  "archive_tag": "archive-20270101-034947",
+  "release_url": "https://github.com/Xihuan520/uniknect-micropython/releases/tag/archive-20270101-034947",
+  "verify_rc": 0,
+  "verify_ok": true,
+  "failures": [],
+  "warnings": [
+    "external-silabs-cp210x-driver-http403-from-cloud-and-windows-egress"
+  ],
+  "stats": {
+    "branches": 1,
+    "tags": 7,
+    "issues": 0,
+    "pull_requests": 0,
+    "issue_comments": 0,
+    "pr_reviews": 0,
+    "pr_review_comments": 0,
+    "timeline_events": 0,
+    "releases": 7,
+    "release_assets": 7,
+    "forks": 6,
+    "contributors": 2,
+    "labels": 9,
+    "actions_runs": 0,
+    "metadata_errors": 0,
+    "has_pages": false,
+    "license": "Apache-2.0"
+  },
+  "attachments": {
+    "urls_total": 552,
+    "candidate_attachments": 21,
+    "downloaded_or_cached": 8,
+    "failed": 13,
+    "bytes": 53979269,
+    "note": "13 failed GitHub API URLs are release-asset endpoint metadata; all 7 binary assets were successfully downloaded and synced via authenticated gh api."
+  },
+  "external_files": {
+    "candidates": 2,
+    "downloaded_or_cached": 1,
+    "failed": 1,
+    "bytes": 146913
+  },
+  "upstream_release_sync": {
+    "source": 7,
+    "downloaded": 7,
+    "uploaded": 7,
+    "skipped_same_size": 0,
+    "preserved_conflicts": 0,
+    "failed": 0
+  },
+  "status": "complete-with-one-external-blocked-driver",
+  "target_head": "0f5d6914ce648fec1fa1221eadd679644e3f53b6",
+  "resolved_warnings": [
+    "lfs-restore",
+    "release-asset-download",
+    "final-report-copy",
+    "reused-run-download-cache",
+    "mirror-branch-ff-push"
+  ],
+  "manual_followups": [
+    {
+      "item": "CP210x Universal Windows Driver",
+      "source_pdf": "docs/Quectel_UniKnect_Gen1_Pro_软件开发指导_V1.1_Preliminary_20260310.pdf",
+      "url": "https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip",
+      "issue": "HTTP 403 from Silabs Akamai when downloaded from cloud host; official driver page and failure evidence archived.",
+      "next_action": "Download from a residential Windows browser or Silabs page; verify publisher and hash before use."
+    }
+  ],
+  "automation_warnings_before_final_sync": [],
+  "known_unavailable": {
+    "external_driver": "CP210x Universal Windows Driver official URL blocked by Akamai from cloud and Windows desktop attempts; no unverified replacement used.",
+    "github_api_asset_urls": 13,
+    "github_api_asset_note": "These are release asset endpoint metadata URLs, not missing firmware files; all 7 release assets downloaded and synced."
+  },
+  "finalized_at": "2026-12-31T20:51:24.967328+00:00"
+}

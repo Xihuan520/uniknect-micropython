@@ -1,0 +1,14 @@
+{
+  "attempted_at": "2027-01-01T04:45:00+08:00",
+  "source": "Windows desktop environment",
+  "url": "https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip",
+  "powershell": {
+    "result": "HTTP 403 Access Denied from Akamai edge; reference 18.fff1302.1798749488.13426602",
+    "headers_used": ["Mozilla/5.0", "Referer: https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers", "Accept: application/zip"]
+  },
+  "built_in_browser": {
+    "result": "BrowserUse sending window binding timed out",
+    "error": "window binding timeout"
+  },
+  "conclusion": "Official binary was not obtained. Do not substitute an unverified third-party archive. The source PDF reference and official driver page are preserved."
+}
